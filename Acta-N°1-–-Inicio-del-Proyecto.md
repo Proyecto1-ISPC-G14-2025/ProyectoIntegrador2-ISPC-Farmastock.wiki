@@ -20,8 +20,8 @@
 
 ## Tareas asignadas
 
-| Tarea | Responsable | Estado | Fecha Límite |
-|-------|-------------|--------|--------------|
+| Tarea | Responsable | 
+|-------|-------------|
 | Investigar problemáticas reales en farmacias | Cesar Ramiro Ruggieri
 | Relevar posibles soluciones existentes | Nicolas Calmucci
 
